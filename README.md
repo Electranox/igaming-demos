@@ -15,7 +15,7 @@
 
 This is a personal portfolio project. I designed and built three small, self-contained casino-style game prototypes from scratch: a prison-break wall puncher, a football-tennis rally and a 3D boxing match. All three are written in TypeScript and three.js, run in any modern browser, and were built with AI-assisted prototyping using Claude Code.
 
-Each game has a full round loop (bet, play, cash out or lose), the same exact multiplier math (RTP 78%, a ladder up to x2,000, the house edge on the first step), a responsive phone and desktop layout, sound, and win celebrations. The UI is in Turkish. Every game runs on a **demo balance only**: there are no payments, no accounts and no backend, and nothing can be won or lost for real.
+Each game has a full round loop (bet, play, cash out or lose), the same exact multiplier math (RTP 78%, a ladder up to x2,000, the house edge on the first step), a responsive phone and desktop layout, sound, and win celebrations. The UI is in Turkish; Süper Vole also speaks English. Every game runs on a **demo balance only**: there are no payments, no accounts and no backend, and nothing can be won or lost for real.
 
 ## ▶ Play now
 
@@ -24,7 +24,7 @@ No install, no login. Open a link on your phone or computer.
 | Game | What it is | Play |
 | --- | --- | --- |
 | **Duvardan Kaçış**<br><sub>Escape Through the Wall</sub> | First-person prison break: punch through 10 to 20 walls toward 2,000x, avoid the iron blocks | [![Play Duvardan Kaçış](https://img.shields.io/badge/Play-Duvardan_Ka%C3%A7%C4%B1%C5%9F-ff8a1f?style=flat-square)](https://electranox.github.io/igaming-demos/duvardan-kacis.html) |
-| **Süper Vole**<br><sub>Super Volley</sub> | Football-tennis rally: choose your shot and your risk on every touch | [![Play Süper Vole](https://img.shields.io/badge/Play-S%C3%BCper_Vole-7ed321?style=flat-square)](https://electranox.github.io/igaming-demos/super-vole.html) |
+| **Süper Vole**<br><sub>Super Volley</sub> | Football-tennis rally in a stadium: keep the ball in play and climb toward 2,000x, on four difficulties | [![Play Süper Vole](https://img.shields.io/badge/Play-S%C3%BCper_Vole-7ed321?style=flat-square)](https://electranox.github.io/igaming-demos/super-vole.html) |
 | **Nakavt**<br><sub>Knockout</sub> | 3D boxing: every landed punch climbs the ladder toward 2,000x | [![Play Nakavt](https://img.shields.io/badge/Play-Nakavt-ff4f8b?style=flat-square)](https://electranox.github.io/igaming-demos/nakavt/) [![Over the shoulder](https://img.shields.io/badge/Camera-Over_the_shoulder-ff4f8b?style=flat-square)](https://electranox.github.io/igaming-demos/nakavt/?cam=ots) |
 
 All three are also linked from the landing page: **[electranox.github.io/igaming-demos](https://electranox.github.io/igaming-demos/)**
@@ -90,52 +90,53 @@ You are locked in a prison cell, seen in first person through a pair of hand-dra
 
 ## Süper Vole · *Super Volley*
 
-> *Every touch is a bet. Play it safe with a pass, or go for the bicycle kick and triple your multiplier, all the way to 2,000x.*
+> *Keep the ball in play. Every touch lifts the multiplier, all the way to 2,000x, and you decide when to take the money.*
 
 <table>
   <tr>
-    <td align="center" width="25%"><img src="img/readme/super-vole-r6-01-first-touch-picker.jpg" width="230" alt="First touch: the three shot tiles with their real chances"></td>
-    <td align="center" width="25%"><img src="img/readme/super-vole-r6-02-mid-rally.jpg" width="230" alt="Mid-rally at x7.50 after a pass, a volley and a bicycle kick"></td>
-    <td align="center" width="25%"><img src="img/readme/super-vole-r6-03-one-kick-from-2000x.jpg" width="230" alt="At x729 a bicycle kick would reach the x2,000 cap"></td>
-    <td align="center" width="25%"><img src="img/readme/super-vole-r6-04-mac-sayisi-2000x.jpg" width="230" alt="MAÇ SAYISI! at x2,000"></td>
+    <td align="center" width="25%"><img src="img/readme/super-vole-r8-01-start.jpg" width="230" alt="Before the serve: bet, start button and difficulty in one bar"></td>
+    <td align="center" width="25%"><img src="img/readme/super-vole-r8-02-rally.jpg" width="230" alt="Mid-rally at x2.38 with the joystick and the cash-out button"></td>
+    <td align="center" width="25%"><img src="img/readme/super-vole-r8-03-auto-play.jpg" width="230" alt="Auto play with the number of rounds left on the main button"></td>
+    <td align="center" width="25%"><img src="img/readme/super-vole-r8-04-mac-sayisi-2000x.jpg" width="230" alt="Match point at x2,000: a win of 20,000 on a bet of 10"></td>
   </tr>
   <tr>
-    <td align="center"><sub>First touch: real chances, the house edge included</sub></td>
-    <td align="center"><sub>Pass, volley, bicycle kick: x7.50</sub></td>
-    <td align="center"><sub>One bicycle kick from the x2,000 cap</sub></td>
-    <td align="center"><sub><i>MAÇ SAYISI!</i> (Match point) at x2,000</sub></td>
+    <td align="center"><sub>Bet, start, difficulty: one bar</sub></td>
+    <td align="center"><sub>Run to the ball, cash out when you like</sub></td>
+    <td align="center"><sub>Auto play counts down the rounds left</sub></td>
+    <td align="center"><sub><i>MAÇ SAYISI</i> (Match point) at x2,000</sub></td>
   </tr>
 </table>
 
-Two chibi kids play a football-tennis rally on a sunny, brick-walled courtyard court. On every touch you choose your risk: a safe **PAS** (pass), a riskier **VOLE** (volley), or an acrobatic **RÖVEŞATA** (bicycle kick). Each successful touch multiplies the stake, and you can cash out at any point. Reach x2,000 or land ten in a row and **MAÇ SAYISI** (match point) pays out automatically with a full celebration.
+A one-on-one football-tennis rally on a grass court in a packed stadium. The ball comes over the net, you run to it with the joystick, and your player sends it back with a pass, a volley or a bicycle kick. Every good touch climbs one step up the multiplier ladder. Cash out at any point, or reach x2,000 and **MAÇ SAYISI** (match point) pays out automatically.
 
 **How to play**
 
-1. Set your stake (1 to 500 demo TL) and press **BAŞLA** (Start). The opponent serves.
-2. Pick a shot. Each tile shows the real chance of this touch, its factor and the multiplier you would reach:
-   - **PAS**: ×1.25, 62.4% on the first touch, then about 80%
-   - **VOLE**: ×2, 39% on the first touch, then 50%
-   - **RÖVEŞATA**: ×3, 26% on the first touch, then 1 in 3
-3. A hit raises the multiplier and the rally goes on. A miss (net, out or a whiffed bicycle kick) loses the stake.
-4. After one successful touch, press **PARAYI AL** (Cash out) to bank stake × multiplier.
-5. Reaching x2,000, or ten successful touches, pays out automatically.
-6. Optional **JOYSTİK** mode: run your kid to the ball yourself with a virtual stick or WASD / arrow keys.
+1. Set your bet (1 to 500 demo TL) and the difficulty: Kolay (Easy), Orta (Medium), Zor (Hard) or Çok Zor (Very hard). Then press **BAŞLA** (Start).
+2. Touch anywhere in the lower part of the court and drag to run (WASD or arrow keys on a desktop). Get to the ring on the grass before the second bounce and your player hits the ball at once.
+3. A good touch raises the multiplier and the rally goes on. A miss, a net ball, an out or a double bounce loses the bet.
+4. After one good touch, press **PARAYI AL** (Cash out) to take bet × multiplier.
+5. Or open **OTOMATİK** (Auto): choose the multiplier or the number of touches to cash out at and the number of rounds, and watch.
+
+| Difficulty | Opponent | First steps | Touches to x2,000 | First touch |
+| --- | --- | --- | --- | --- |
+| Kolay | Çaylak (Rookie) | x1.13 · x1.29 · x1.47 | 59 | 69% |
+| Orta | Usta (Pro) | x1.24 · x1.54 · x1.91 | 35 | 62.9% |
+| Zor | Kaptan (Captain) | x1.43 · x2.06 · x2.96 | 21 | 54.5% |
+| Çok Zor | Kral (King) | x1.79 · x3.21 · x5.77 | 13 | 43.6% |
 
 **Highlights**
 
-- Player-chosen risk on every touch, with three distinct shot animations: inside-foot pass, jumping volley and a full bicycle-kick flip
-- Rally progress bar with a chip per touch and a trophy slot for match point
-- Comic-book callouts on hits (PERFECTO!, SÜPER VOLE!, RÖVEŞATA!) and misses (FİLEYE!, AUT!, ISKA!, ÇİFT SEKME!)
-- BÜYÜK, MEGA and EFSANE win tiers with a sunburst, a count-up and confetti
-- Two play modes: pick every shot yourself, or run to the ball with the joystick and let the game pick the shot, on the same multipliers and odds
-- Portrait phone layout with a thumb-zone dock, and a desktop layout with a side control panel
+- Five players modelled entirely in code, one opponent per difficulty, moved by motion-capture clips
+- A stadium with a full crowd, a scoreboard that keeps the score, an umpire, line judges and a cameraman
+- Left- and right-footed kicks, chosen by the side the ball comes from, and a slow-motion bicycle kick
+- Every sound is synthesized while you play: boot on ball, footsteps on grass, the crowd, the referee's whistle and three stadium tracks
+- Turkish and English, on phones (portrait or landscape) and desktops
 
 **Math**
 
-- Target **RTP 78%**, exact for every strategy: any mix of shots, cashing out after any touch, or the automatic end.
-- The house edge sits entirely on the first touch (success 78 / M′); every later touch is fair (success M / M′), where M′ is the multiplier the shot would reach, rounded down to the kuruş.
-- The rally is capped at **x2,000**: seven bicycle kicks in a row reach it. Every shot sequence up to ten touches is enumerated in the tests with exact rational arithmetic.
-- Outcome first: an exact uniform per touch is drawn at BAŞLA, always the same amount of randomness whatever you play. Your choice only sets the threshold.
+- Exact **RTP 78%** on every difficulty, wherever you cash out: the chance of reaching a multiplier × that multiplier is always 0.78. With the joystick this assumes that you reach the ball.
+- The house edge sits entirely on the first touch (0.78 ÷ the first step). Every later touch is fair (current multiplier ÷ next one).
+- Outcome first: the randomness of every touch is drawn at BAŞLA. Which kick you see and who your opponent is are only for show.
 
 <p align="center"><a href="https://electranox.github.io/igaming-demos/super-vole.html"><b>▶ Play Süper Vole</b></a></p>
 
@@ -214,9 +215,9 @@ Pick one of four cartoon boxers, set your bet and difficulty, and step into a ne
 - **AI-assisted prototyping.** All three games were designed and built with Claude Code, from written design specs and step-by-step plans to code, tests and automated screenshot checks.
 - **TypeScript + three.js, built with Vite.** A shared engine package (game clock, seeded RNG, integer money math, Turkish number formatting) is reused by all three games.
 - **Logic separate from presentation.** Each game's rules are a pure TypeScript state machine with no DOM and no timers. A presenter turns its transitions into scene, UI and audio choreography.
-- **Fair, testable math.** Outcomes are drawn first from a seeded RNG stream, separate from any cosmetic randomness, and multipliers use exact integer math. 551 Vitest tests cover the engine and all three games, including exact rational RTP proofs and Monte Carlo checks for every game.
-- **Visuals made in code.** Duvardan Kaçış and Süper Vole draw everything procedurally: canvas textures, toon materials and skinned chibi characters, with no image or model files. Nakavt uses rigged GLB fighters driven by motion-capture boxing clips and a procedural rig, with shadow-map-free fighter shadows and a GPU-instanced crowd.
-- **Post-processing.** MSAA and bloom in every game, plus custom finishing passes in Süper Vole and Nakavt: vignette, radial zoom blur on big moments and, in Nakavt, chromatic aberration.
+- **Fair, testable math.** Outcomes are drawn first from a seeded RNG stream, separate from any cosmetic randomness, and multipliers use exact integer math. 584 Vitest tests cover the engine and all three games, including exact rational RTP proofs and Monte Carlo checks for every game.
+- **Visuals made in code.** Duvardan Kaçış draws everything procedurally, with no image or model files. Süper Vole builds its stadium and crowd at runtime; its players are sculpted by a script from solid shapes, skinned to one skeleton and packed losslessly to about 2 MB. Nakavt uses rigged GLB fighters driven by motion-capture boxing clips and a procedural rig, with shadow-map-free fighter shadows and a GPU-instanced crowd.
+- **Post-processing.** MSAA and bloom in every game, plus custom finishing passes in Süper Vole and Nakavt: vignette and light sharpening in Süper Vole, radial zoom blur and chromatic aberration in Nakavt.
 - **Synthesized audio.** Duvardan Kaçış and Süper Vole synthesize every sound effect at runtime. Nakavt layers recorded effects and a crowd loop over the same synth engine, which takes over whenever a file is missing.
 - **Automated checks.** Playwright smoke tests play real rounds on phone and desktop viewports and fail on console errors; for Nakavt, a frame-by-frame check verifies that the over-the-shoulder camera never hides the opponent's face.
 - **Single-file builds.** Duvardan Kaçış and Süper Vole ship as one self-contained HTML file that even runs offline.
