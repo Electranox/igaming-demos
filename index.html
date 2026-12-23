@@ -5,7 +5,8 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#0e1014" />
-    <link rel="icon" href="data:," />
+    <link rel="icon" type="image/webp" href="icons/super-vole-64.webp" />
+    <link rel="apple-touch-icon" href="icons/super-vole-180.png" />
     <title>iGaming Demos · Oyun demoları</title>
     <style>
       :root {
@@ -37,7 +38,9 @@
         border-top: 3px solid var(--c);
       }
       .game img { width: 112px; height: auto; aspect-ratio: 323 / 700; border-radius: 14px; display: block; background: #000; }
-      .game h2 { margin: 0 0 4px; font-size: 22px; line-height: 1.1; }
+      .game .head { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+      .game .head img { width: 60px; height: 60px; aspect-ratio: 1; margin: 0; flex: none; border-radius: 0; background: none; }
+      .game h2 { margin: 0; font-size: 22px; line-height: 1.1; }
       .game p { margin: 0 0 12px; color: var(--muted); font-size: 14.5px; }
       .play {
         display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 20px;
@@ -68,7 +71,7 @@
         <li class="game is-dk">
           <img src="img/duvardan-kacis.jpg" alt="Duvardan Kaçış oyun ekranı" width="323" height="700" />
           <div>
-            <h2>Duvardan Kaçış</h2>
+            <div class="head"><img src="icons/duvardan-kacis-360.webp" alt="" width="60" height="60" /><h2>Duvardan Kaçış</h2></div>
             <p>Duvarı kır, hücre hücre kaç. Her kat çarpanı büyütür; demir bloğa denk gelirsen bahis yanar.</p>
             <a class="play" href="duvardan-kacis.html">Oyna</a>
           </div>
@@ -76,7 +79,7 @@
         <li class="game is-sv">
           <img src="img/super-vole.jpg" alt="Süper Vole oyun ekranı" width="323" height="700" />
           <div>
-            <h2>Süper Vole</h2>
+            <div class="head"><img src="icons/super-vole-360.webp" alt="" width="60" height="60" /><h2>Süper Vole</h2></div>
             <p>Ayak tenisi. Zorluğu seç, joystick’le koşup topa ikinci sekmeden önce yetiş; her vuruş çarpanı 2.000x’e kadar büyütür. İstediğin an PARAYI AL.</p>
             <a class="play" href="super-vole.html">Oyna</a>
           </div>
@@ -84,7 +87,7 @@
         <li class="game is-nk">
           <img src="img/nakavt.jpg" alt="Nakavt oyun ekranı" width="323" height="700" />
           <div>
-            <h2>Nakavt</h2>
+            <div class="head"><img src="icons/nakavt-360.webp" alt="" width="60" height="60" /><h2>Nakavt</h2></div>
             <p>Boks. Boksörünü ve zorluğu seç, BAŞLA, sonra SOL ya da SAĞ yumrukla çarpanı 2.000x’e kadar büyüt; rakip karşılık verirse nakavt olursun, ondan önce PARAYI AL.</p>
             <a class="play" href="nakavt/">Oyna</a>
           </div>
