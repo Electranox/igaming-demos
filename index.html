@@ -50,9 +50,11 @@
       .game.is-dk { --c: #ff8a1f; }
       .game.is-sv { --c: #9bff3c; }
       .game.is-nk { --c: #ff4f8b; }
+      .game.is-hk { --c: #ffc21a; }
       @media (min-width: 900px) {
-        .games { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-        .game { grid-template-columns: 1fr; align-items: start; }
+        main { max-width: 1180px; }
+        .games { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+        .game { grid-template-columns: 1fr; align-items: start; align-content: start; }
         .game img { width: 100%; max-width: 220px; margin: 0 auto; }
       }
       footer { color: var(--muted); font-size: 13.5px; display: grid; gap: 4px; }
@@ -63,11 +65,19 @@
       <header>
         <span class="eyebrow">iGAMING DEMOS</span>
         <h1>Oyun demoları</h1>
-        <p class="lead">Üç yeni oyun fikrinin oynanabilir demoları. Telefonda dikey tutup oynayabilirsin; masaüstünde de çalışır.</p>
+        <p class="lead">Dört yeni oyun fikrinin oynanabilir demoları. Telefonda dikey tutup oynayabilirsin; masaüstünde de çalışır.</p>
         <div class="badges"><span class="badge">DEMO KREDİ · GERÇEK PARA YOK</span><span class="badge">18+</span></div>
       </header>
 
       <ul class="games">
+        <li class="game is-hk">
+          <img src="img/hurda-kulesi.jpg" alt="Hurda Kulesi oyun ekranı" width="323" height="700" />
+          <div>
+            <div class="head"><img src="icons/hurda-kulesi-360.webp" alt="" width="60" height="60" /><h2>Hurda Kulesi</h2></div>
+            <p>Hurdalık. Vinçle arabaları üst üste diz; duran her araba çarpanı büyütür, kule yıkılırsa bahis yanar. İstediğin an PARAYI AL.</p>
+            <a class="play" href="hurda-kulesi.html">Oyna</a>
+          </div>
+        </li>
         <li class="game is-dk">
           <img src="img/duvardan-kacis.jpg" alt="Duvardan Kaçış oyun ekranı" width="323" height="700" />
           <div>
@@ -96,7 +106,7 @@
 
       <footer>
         <span>Ses ilk dokunuşta açılır. Sayfayı yenilemek yeni bir ₺10.000 demo oturumu başlatır.</span>
-        <span>Sürüm: 23 Aralık 2026</span>
+        <span>Sürüm: 25 Aralık 2026</span>
       </footer>
     </main>
   </body>

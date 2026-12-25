@@ -3,19 +3,19 @@
 </p>
 
 <p align="center">
-  <b>Three original 3D betting-style mini-game prototypes, playable right in the browser on a phone or a desktop.</b><br>
+  <b>Four original betting-style mini-game prototypes, playable right in the browser on a phone or a desktop.</b><br>
   Demo credits only · no real money · 18+
 </p>
 
 <p align="center">
-  <a href="https://electranox.github.io/igaming-demos/"><img src="https://img.shields.io/badge/Live_site-Play_all_three-6d4aff?style=for-the-badge" alt="Live site"></a>
+  <a href="https://electranox.github.io/igaming-demos/"><img src="https://img.shields.io/badge/Live_site-Play_all_four-6d4aff?style=for-the-badge" alt="Live site"></a>
 </p>
 
 ---
 
-This is a personal portfolio project. I designed and built three small, self-contained casino-style game prototypes from scratch: a prison-break wall puncher, a football-tennis rally and a 3D boxing match. All three are written in TypeScript and three.js, run in any modern browser, and were built with AI-assisted prototyping using Claude Code.
+This is a personal portfolio project. I designed and built four small, self-contained casino-style game prototypes from scratch: a prison-break wall puncher, a football-tennis rally, a 3D boxing match and a scrapyard tower of wrecked cars. All four are written in TypeScript and three.js, run in any modern browser, and were built with AI-assisted prototyping using Claude Code.
 
-Each game has a full round loop (bet, play, cash out or lose), the same exact multiplier math (RTP 78%, a ladder up to x2,000, the house edge on the first step), a responsive phone and desktop layout, sound, and win celebrations. The UI is in Turkish; Süper Vole also speaks English. Every game runs on a **demo balance only**: there are no payments, no accounts and no backend, and nothing can be won or lost for real.
+Each game has a full round loop (bet, play, cash out or lose), the same exact multiplier math (RTP 78%, multipliers capped at x2,000, the house edge on the first step), a responsive phone and desktop layout, sound, and win celebrations. The UI is in Turkish; Duvardan Kaçış, Süper Vole and Hurda Kulesi also speak English. Every game runs on a **demo balance only**: there are no payments, no accounts and no backend, and nothing can be won or lost for real.
 
 ## ▶ Play now
 
@@ -26,8 +26,9 @@ No install, no login. Open a link on your phone or computer.
 | **Duvardan Kaçış**<br><sub>Escape Through the Wall</sub> | First-person prison break: punch through 10 to 20 walls toward 2,000x, avoid the iron blocks | [![Play Duvardan Kaçış](https://img.shields.io/badge/Play-Duvardan_Ka%C3%A7%C4%B1%C5%9F-ff8a1f?style=flat-square)](https://electranox.github.io/igaming-demos/duvardan-kacis.html) |
 | **Süper Vole**<br><sub>Super Volley</sub> | Football-tennis rally in a stadium: keep the ball in play and climb toward 2,000x, on four difficulties | [![Play Süper Vole](https://img.shields.io/badge/Play-S%C3%BCper_Vole-7ed321?style=flat-square)](https://electranox.github.io/igaming-demos/super-vole.html) |
 | **Nakavt**<br><sub>Knockout</sub> | 3D boxing: every landed punch climbs the ladder toward 2,000x | [![Play Nakavt](https://img.shields.io/badge/Play-Nakavt-ff4f8b?style=flat-square)](https://electranox.github.io/igaming-demos/nakavt/) [![Over the shoulder](https://img.shields.io/badge/Camera-Over_the_shoulder-ff4f8b?style=flat-square)](https://electranox.github.io/igaming-demos/nakavt/?cam=ots) |
+| **Hurda Kulesi**<br><sub>Scrap Tower</sub> | Scrapyard crane: stack wrecked cars, every one that stays raises the multiplier | [![Play Hurda Kulesi](https://img.shields.io/badge/Play-Hurda_Kulesi-ffc21a?style=flat-square)](https://electranox.github.io/igaming-demos/hurda-kulesi.html) |
 
-All three are also linked from the landing page: **[electranox.github.io/igaming-demos](https://electranox.github.io/igaming-demos/)**
+All four are also linked from the landing page: **[electranox.github.io/igaming-demos](https://electranox.github.io/igaming-demos/)**
 
 ---
 
@@ -201,6 +202,42 @@ Pick one of four cartoon boxers, set your bet and difficulty, and step into a ne
 
 ---
 
+## Hurda Kulesi · *Scrap Tower*
+
+> *Stack one wreck on another. The tower pays more with every car, until it comes down.*
+
+<table>
+  <tr>
+    <td align="center" width="25%"><img src="img/readme/hurda-kulesi-01-crane.jpg" width="230" alt="A wrecked car hangs from the crane over a small tower"></td>
+    <td align="center" width="25%"><img src="img/readme/hurda-kulesi-02-tower.jpg" width="230" alt="Nine cars up, high over the scrapyard"></td>
+    <td align="center" width="25%"><img src="img/readme/hurda-kulesi-03-collapse.jpg" width="230" alt="The tower falls apart"></td>
+    <td align="center" width="25%"><img src="img/readme/hurda-kulesi-04-win.jpg" width="230" alt="KAZANDIN sign after cashing out"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Let go of the car with <i>BIRAK</i></sub></td>
+    <td align="center"><sub>Nine cars up</sub></td>
+    <td align="center"><sub>One too many</sub></td>
+    <td align="center"><sub>Cashed out in time: <i>KAZANDIN!</i></sub></td>
+  </tr>
+</table>
+
+A magnet crane swings wrecked cars over a platform in a hand-drawn scrapyard. Press **BIRAK** (Drop): if the car stays, the multiplier goes up; if the tower falls, the bet is lost. **PARAYI AL** (Cash out) takes bet × multiplier after any car.
+
+**Highlights**
+
+- Eleven kinds of cars: the heavy ones raise the multiplier more and are just as much less likely to stay
+- Four difficulties with towers of 20, 15, 12 or 10 cars, and auto play with a target car
+- An original looping funk-rock soundtrack and effects cut from real recordings, with separate switches for music and effects
+
+**Math**
+
+- Exact **RTP 78%** after every car: the chance that the tower stands × its multiplier is always 0.78. The multiplier is capped at x2,000.
+- The whole round is fixed when the first car is dropped. When and where you let go changes only how it looks, and the rules in the game say so.
+
+<p align="center"><a href="https://electranox.github.io/igaming-demos/hurda-kulesi.html"><b>▶ Play Hurda Kulesi</b></a></p>
+
+---
+
 ## How it was made
 
 <p>
@@ -212,15 +249,16 @@ Pick one of four cartoon boxers, set your bet and difficulty, and step into a ne
   <img src="https://img.shields.io/badge/GSAP-0AE448?style=flat-square&logo=greensock&logoColor=black" alt="GSAP">
 </p>
 
-- **AI-assisted prototyping.** All three games were designed and built with Claude Code, from written design specs and step-by-step plans to code, tests and automated screenshot checks.
-- **TypeScript + three.js, built with Vite.** A shared engine package (game clock, seeded RNG, integer money math, Turkish number formatting) is reused by all three games.
+- **AI-assisted prototyping.** All four games were designed and built with Claude Code, from written design specs and step-by-step plans to code, tests and automated screenshot checks.
+- **TypeScript + three.js, built with Vite.** A shared engine package (game clock, seeded RNG, integer money math, Turkish number formatting) is reused by all four games.
 - **Logic separate from presentation.** Each game's rules are a pure TypeScript state machine with no DOM and no timers. A presenter turns its transitions into scene, UI and audio choreography.
-- **Fair, testable math.** Outcomes are drawn first from a seeded RNG stream, separate from any cosmetic randomness, and multipliers use exact integer math. 584 Vitest tests cover the engine and all three games, including exact rational RTP proofs and Monte Carlo checks for every game.
-- **Visuals made in code.** Duvardan Kaçış draws everything procedurally, with no image or model files. Süper Vole builds its stadium and crowd at runtime; its players are sculpted by a script from solid shapes, skinned to one skeleton and packed losslessly to about 2 MB. Nakavt uses rigged GLB fighters driven by motion-capture boxing clips and a procedural rig, with shadow-map-free fighter shadows and a GPU-instanced crowd.
+- **Fair, testable math.** Outcomes are drawn first from a seeded RNG stream, separate from any cosmetic randomness, and multipliers use exact integer math. 620 Vitest tests cover the engine and all four games, including exact rational RTP proofs and Monte Carlo checks for every game.
+- **Visuals.** Duvardan Kaçış draws everything procedurally, with no image or model files. Süper Vole builds its stadium and crowd at runtime; its players are sculpted by a script from solid shapes, skinned to one skeleton and packed losslessly to about 2 MB. Hurda Kulesi is hand-drawn-style 2D art made with AI image tools, then cut, corrected and animated in code. Nakavt uses rigged GLB fighters driven by motion-capture boxing clips and a procedural rig, with shadow-map-free fighter shadows and a GPU-instanced crowd.
 - **Post-processing.** MSAA and bloom in every game, plus custom finishing passes in Süper Vole and Nakavt: vignette and light sharpening in Süper Vole, radial zoom blur and chromatic aberration in Nakavt.
 - **Synthesized audio.** Duvardan Kaçış and Süper Vole synthesize every sound effect at runtime. Nakavt layers recorded effects and a crowd loop over the same synth engine, which takes over whenever a file is missing.
+- **Soundtrack.** Hurda Kulesi's music was made with AI music tools and cut into a seamless loop; its effects are CC0 recordings.
 - **Automated checks.** Playwright smoke tests play real rounds on phone and desktop viewports and fail on console errors; for Nakavt, a frame-by-frame check verifies that the over-the-shoulder camera never hides the opponent's face.
-- **Single-file builds.** Duvardan Kaçış and Süper Vole ship as one self-contained HTML file that even runs offline.
+- **Single-file builds.** Duvardan Kaçış, Süper Vole and Hurda Kulesi each ship as one self-contained HTML file that even runs offline.
 
 ## Source code
 
