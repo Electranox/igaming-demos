@@ -258,7 +258,7 @@ A magnet crane swings wrecked cars over a platform in a hand-drawn scrapyard. Pr
 - **Synthesized audio.** Duvardan Kaçış and Süper Vole synthesize every sound effect at runtime. Nakavt layers recorded effects and a crowd loop over the same synth engine, which takes over whenever a file is missing.
 - **Soundtrack.** Hurda Kulesi's music was made with AI music tools and cut into a seamless loop; its effects are CC0 recordings.
 - **Automated checks.** Playwright smoke tests play real rounds on phone and desktop viewports and fail on console errors; for Nakavt, a frame-by-frame check verifies that the over-the-shoulder camera never hides the opponent's face.
-- **Single-file builds.** Duvardan Kaçış, Süper Vole and Hurda Kulesi each ship as one self-contained HTML file that even runs offline.
+- **Single-file builds.** Duvardan Kaçış and Süper Vole each ship as one self-contained HTML file that even runs offline.
 
 ## Source code
 
