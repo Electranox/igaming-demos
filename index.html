@@ -51,12 +51,14 @@
       .game.is-sv { --c: #9bff3c; }
       .game.is-nk { --c: #ff4f8b; }
       .game.is-hk { --c: #ffc21a; }
+      .game.is-ta { --c: #4aa8ff; }
       @media (min-width: 900px) {
-        main { max-width: 1180px; }
-        .games { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+        main { max-width: 1380px; }
+        .games { grid-template-columns: repeat(3, minmax(0, 1fr)); }
         .game { grid-template-columns: 1fr; align-items: start; align-content: start; }
         .game img { width: 100%; max-width: 220px; margin: 0 auto; }
       }
+      @media (min-width: 1240px) { .games { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
       footer { color: var(--muted); font-size: 13.5px; display: grid; gap: 4px; }
     </style>
   </head>
@@ -65,11 +67,19 @@
       <header>
         <span class="eyebrow">iGAMING DEMOS</span>
         <h1>Oyun demoları</h1>
-        <p class="lead">Dört yeni oyun fikrinin oynanabilir demoları. Telefonda dikey tutup oynayabilirsin; masaüstünde de çalışır.</p>
+        <p class="lead">Beş yeni oyun fikrinin oynanabilir demoları. Telefonda dikey tutup oynayabilirsin; masaüstünde de çalışır.</p>
         <div class="badges"><span class="badge">DEMO KREDİ · GERÇEK PARA YOK</span><span class="badge">18+</span></div>
       </header>
 
       <ul class="games">
+        <li class="game is-ta">
+          <img src="img/topac-arenasi.jpg" alt="Topaç Arenası oyun ekranı" width="323" height="700" />
+          <div>
+            <div class="head"><img src="icons/topac-arenasi-360.webp" alt="" width="60" height="60" /><h2>Topaç Arenası</h2></div>
+            <p>Topaç savaşı. Kazanacağını düşündüğün topacı seç, sonuncusu kalana kadar çarpışsınlar. Atölyede kendi topacını yap; bazı turlarda yıldırım çarpanı büyütür.</p>
+            <a class="play" href="topac-arenasi.html">Oyna</a>
+          </div>
+        </li>
         <li class="game is-hk">
           <img src="img/hurda-kulesi.jpg" alt="Hurda Kulesi oyun ekranı" width="323" height="700" />
           <div>
